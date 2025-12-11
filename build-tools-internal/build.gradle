@@ -285,7 +285,7 @@ dependencies {
     testImplementation buildLibs.asm
     integTestImplementation buildLibs.asm
     api(buildLibs.snakeyaml)
-    api("org.slf4j:slf4j-api:2.0.6") {
+    api("org.slf4j:slf4j-api:2.0.17") {
       because("Align with what we use in production")
     }
   }
